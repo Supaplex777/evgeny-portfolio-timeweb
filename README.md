@@ -1,8 +1,8 @@
-# Evgeny Portfolio — AI Automation Specialist
+# Сайт-портфолио Евгения Смирнова — ИИ и автоматизация
 
-Интерактивное профессиональное портфолио Евгения Смирнова: AI-ассистент, проекты и сертификаты из Supabase, контактная форма и production-развёртывание на Timeweb Cloud App Platform.
+Интерактивное профессиональное портфолио Евгения Смирнова: AI-ассистент, проекты и сертификаты из Supabase, контактная форма и развёртывание в рабочем окружении на Timeweb Cloud App Platform.
 
-## Live Demo
+## Демонстрация
 
 [Открыть сайт](https://supaplex777-evgeny-portfolio-timeweb-1140.twc1.net/)
 
@@ -14,10 +14,10 @@
 - управление проектами для авторизованного владельца
 - сертификаты из Supabase Storage
 - контактная форма: сохранение заявок и серверная доставка email
-- responsive-интерфейс для мобильных устройств, ноутбуков и широких экранов
+- адаптивный интерфейс для мобильных устройств, ноутбуков и широких экранов
 - WebP-оптимизация визуальных материалов
 
-## Stack
+## Технологии
 
 - HTML, CSS, JavaScript
 - Node.js, Express
@@ -30,17 +30,17 @@
 - **Frontend:** `public/index.html`, CSS/JS и WebP-ассеты.
 - **Backend:** Express, `/api/ai`, `/api/contact`, `/health`.
 - **Data:** Supabase Database, Storage и RLS-политики.
-- **Email:** Resend API вызывается только сервером, если настроены environment variables.
+- **Email:** Resend API вызывается только сервером, если настроены переменные окружения.
 
 ## Безопасность
 
-- Секреты хранятся только в environment variables, не в GitHub.
+- Секреты хранятся только в переменных окружения, не в GitHub.
 - `service_role` не используется во frontend.
 - Доступ Supabase ограничен RLS; публичные заявки не читаются из браузера.
 - `/api/ai` и `/api/contact` защищены rate limit; форма содержит honeypot и защиту от повторной отправки.
 - GitHub Secret Scanning: **No secrets found**.
 
-## Project structure
+## Структура проекта
 
 ```text
 evgeny-portfolio-timeweb/
@@ -62,7 +62,7 @@ evgeny-portfolio-timeweb/
 └── README.md
 ```
 
-## Local run
+## Локальный запуск
 
 ```bash
 npm ci
@@ -72,7 +72,7 @@ npm test   # TerraIntel, certificates и /api/contact (сеть и реальн�
 
 Приложение будет доступно на `http://localhost:3000`.
 
-## Environment variables
+## Переменные окружения
 
 ```text
 POLZA_API_KEY
@@ -111,18 +111,18 @@ TERRAINTEL_TIMEOUT_MS   # таймаут запроса к Polza, по умол�
 - «PDF» — печать через браузер (`window.print`), отдельного PDF-генератора нет.
 - MapTiler key используется в браузере: в кабинете MapTiler должны быть заданы разрешённые домены.
 
-## Project handoff
+## Документация для разработчиков
 
-[Полный handoff проекта](docs/PROJECT_HANDOFF.md) — архитектура, модули, маршруты, env, production, тесты и правила разработки для нового агента/разработчика.
+[Полная техническая документация](docs/PROJECT_HANDOFF.md) — архитектура, модули, маршруты, env, production, тесты и правила разработки для нового агента/разработчика.
 
-## Production
+## Развёртывание
 
 - Branch: `main`
 - Hosting: Timeweb Cloud App Platform
 - Start command: `npm start`
 - Health check: `/health`
 
-## Author
+## Автор
 
 Евгений Смирнов — AI Automation Specialist
 
